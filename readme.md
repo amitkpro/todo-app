@@ -19,7 +19,7 @@ A robust backend service for a Todo application built with **Node.js**, **TypeSc
 - [Database Setup](#database-setup)
 - [GraphQL API](#graphql-api)
 - [Docker Setup](#docker-setup)
-- [Contributing](#contributing)
+- [Notes](#Notes)
 
 ## 🛠️ Installation
 
